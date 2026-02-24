@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #222831;
+}
+
+.container {
+    max-width: 1248px;
+    margin: 0 auto;
+}
+
+/* <!-- ========header part start========= --> */
+
+header {
+    padding: 48px 0;
+    border: 1px solid rgb(238, 238, 238, .1);
+}
+
+header nav .nav_wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+header nav .nav_wrapper ul li {
+    display: inline-block;
+    margin-left: 48px;
+}
+
+header nav .nav_wrapper ul li a {
+    color: #EEEEEE;
+    text-decoration: none;
+    font-size: 18px;
+    font width: 400;
+}
+
+/* <!-- ========header part end========= --> */
+
+/* <!-- ========banner part start========= --> */
+
+#banner {
+    padding-top: 172px;
+    padding-bottom: 73px;
+}
+
+#banner .banner_wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+#banner .text_area {
+    display: flex;
+    align-items: center;
+    margin-top: 39px;
+    gap: 20px;
+}
+
+#banner .text_area img {
+    margin-top: 50px;
+}
+
+#banner .text_area h1 {
+    color: #EEEEEE;
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 103px;
+    margin-bottom: 48px;
+}
+
+#banner .text_area h1 span {
+    color: #00ADB5;
+}
+
+#banner .text_area button {
+    background-color: #00ADB5;
+    border: none;
+    color: #EEEEEE;
+    padding: 10px 32px;
+    border-radius: 24px;
+    text-shadow: 0px 4px 4px rgb(0, 0, 5);
+    font-weight: 700;
+}
+
+#banner .text_area .download_cv {
+    background-color: #393E46;
+    margin-left: 24px;
+}
+
+#banner .text_area .download_cv i {
+    background: transparent;
+}
+
+/* <!-- ========about part start========= --> */
+#about {
+    padding-top: 135px;
+    padding-bottom: 69px;
+    border-bottom: 1px solid rgb(238, 238, 238, .1);
+    margin-bottom: 132px;
+}
+
+#about .about_wrapper {
+    display: flex;
+    justify-content: space-between
+}
+
+#about .about_wrapper .text_area h2 {
+    color: #EEEEEE;
+    font-size: 64px;
+    font-weight: 700;
+}
+
+#about .about_wrapper .text_area h2 span {
+    color: #00ADB5;
+}
+
+#about .about_wrapper .text_area p {
+    color: rgb(238, 238, 238, .75);
+    font-size: 18px;
+    font-weight: 400;
+    max-width: 389px;
+}
+
+#about .about_wrapper .text_area p button {
+    color: #EEEEEE;
+    border: none;
+    background: transparent;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+#about .about_wrapper .text_area .aboutshap1 {
+    margin-bottom: 74px;
+}
+
+#about .about_wrapper .text_area .aboutshap3 {
+    margin-top: 65px;
+    margin-left: 161px;
+}
+
+/* <!-- ========about part end========= --> */
+
+
+/* <!-- ========work part start========= --> */
+
+#works {
+    background-image: url(../image/works.png);
+    no repeat center;
+    background-size: cover;
+    padding: 268px 167px 367px;
+}
+
+#works h2 {
+    color: #EEEEEE;
+    font-size: 64px;
+    font-weight: 700;
+}
+
+#works h2 span {
+    color: #00ADB5;
+    font-size: 64px;
+    font-weight: 700;
+}
+
+#works .works_wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 48px;
+}
+
+#works .navandtabs button {
+    background-color: rgb(57, 62, 70, .5);
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: 24px;
+    padding: 10px 32px;
+    margin-right: 16px;
+    margin-top: 16px;
+    text-shadow: 0px 4px 4px rgb(0, 0, 5);
+
+}
+
+#works .navandtabs .active {
+    background-color: #00ADB5;
+}
+
+/* <!-- ========work part end========= --> */
+
+/* <!-- ========project part start========= --> */
+
+#project{
+    padding-bottom: 258px;
+    border-bottom: 1px solid rgb(238, 238, 238, .1);
+}
+
+#project h2 {
+    color: #EEEEEE;
+    font-size: 64px;
+    font-weight: 700;
+}
+
+#project h2 span {
+    color: #00ADB5;
+    font-size: 64px;
+    font-weight: 700;
+}
+
+#project .contet_title {
+    max-width: 600px;
+    margin-top: 258px;
+}
+
+#project .contact_wrapper {
+    display: flex;
+}
+
+#project .contact_right form label {
+    font-size: 18px;
+    color: #EEEEEE;
+    font-weight: 700;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+#project .contact_right form .inputtext {
+    width: 288px;
+    padding: 16px 0px 16px 24px;
+    background-color: rgb(57, 62, 70, .5);
+    border: none;
+    border-radius: 16px;
+}
+
+#project .contact_right form textarea {
+    width: 600px;
+    height: 280px;
+    padding: 16px 0px 16px 24px;
+    background-color: rgb(57, 62, 70, .5);
+    border: none;
+    border-radius: 16px;
+}
+
+#project .contact_right form textarea::placeholder {
+    font-size: 18px;
+    font-weight: 700;
+    color: rgb(238, 238, 238, .5);
+}
+
+#project .contact_right form input::placeholder {
+    font-size: 18px;
+    font-weight: 700;
+    color: rgb(238, 238, 238, .5);
+}
+
+#project .contact_right form .button {
+    color: #EEEEEE;
+    background-color: #00ADB5;
+    padding: 10px 32px;
+    border: none;
+    border-radius: 24px;
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 24px;
+    display: inline-block;
+}
+
+#project .contact_right form .button input{
+    background: transparent;
+    color: #EEEEEE;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    text-shadow: 0px 4px 4px rgb(0, 0, 5);
+}
+
+#project .contact_right form{
+    margin-top: 90px;
+}
+
+#project .contact_right .keyboard{
+    margin-top: 60px;
+    position: relative;
+    left: 89px;
+}
+
+#project .contact_right .mailbox{
+    margin-top: 17px;
+    position: relative;
+    left: 464px;
+}
+/* <!-- ========project part end========= --> */
+
+
+/* <!-- ========Footer part Start========= --> */
+
+#footer .footer_menu{
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    margin-bottom: 38px;
+    list-style: none;
+    margin-top: 100px;
+}
+#footer .footer_menu li a{
+    color: #EEEEEE;
+    text-decoration: none;
+    font-size: 18px;
+    font width: 400;
+}
+#footer .footer_social{
+    display: flex;
+    justify-content: center;
+    font-size: 48px;
+    gap: 24px;
+}
+#footer .footer_social a{
+    width: 48px;
+    height: 48px;
+    background-color: #2b313a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #EEEEEE;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 400;
+}
+#footer p{
+    position: absolute;
+    right: 40px;
+    padding: 48px 96px;
+    color: rgb(238, 238, 238,.75);
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* <!-- ========Footer part end========= --> */
+
+
+
+
+
+
+
+
